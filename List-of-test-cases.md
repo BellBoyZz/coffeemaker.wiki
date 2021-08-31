@@ -1,4 +1,4 @@
-|ID| Name | Description | Req. No.|
+|Test Case ID| Name | Description | Requirement ID|
 |--|------|-------------|---------|
 |1|testAddDuplicateRecipe()|Test add duplicate recipe in coffee maker|2|
 |2|testAddRecipeOverThree()|Test add recipe over three|2|
