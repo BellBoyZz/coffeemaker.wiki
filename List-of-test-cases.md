@@ -20,3 +20,5 @@
 |TC_18|testPaidMoreThanCoffeeCost()|Test to check that we will get a change back|R_07|
 |TC_19|testMakeCoffeeWithNegativeIndexRecipe()|Test to make a coffee when the index is negative|R_07|
 |TC_20|testMakeCoffeeWithOutOfBoundIndexRecipe()|Test to make a coffee when the index is out of bound|R_07|
+|TC_21|testMakeCoffeeWithNullRecipe()|Test to make a coffee when we input the null recipe|R_07|
+|TC_22|testSetChocolate()|Test to check if the amount of chocolate is added correctly|
