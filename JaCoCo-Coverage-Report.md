@@ -6,3 +6,4 @@
 
 ![](https://media.discordapp.net/attachments/809628830545346572/884705913506787358/Screen_Shot_2564-09-07_at_12.57.45.png)
 
+Both Coffeemaker and Inventory classes got 100% coverage.
