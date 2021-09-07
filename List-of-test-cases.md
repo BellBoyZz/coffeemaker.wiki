@@ -21,4 +21,20 @@
 |TC_19|testMakeCoffeeWithNegativeIndexRecipe()|Test to make a coffee when the index is negative|R_07|
 |TC_20|testMakeCoffeeWithOutOfBoundIndexRecipe()|Test to make a coffee when the index is out of bound|R_07|
 |TC_21|testMakeCoffeeWithNullRecipe()|Test to make a coffee when we input the null recipe|R_07|
-|TC_22|testSetChocolate()|Test to check if the amount of chocolate is added correctly|
+|TC_22|testSetChocolate()|Test to check if the amount of chocolate is correct or not|
+|TC_23|testAddChocolate()|Test to check if the added amount of chocolate is correct or not|
+|TC_24|testAddChocolateWithNoneNumber()|Test that if we add a none number to be the amount of chocolate it will throw an exception|
+|TC_25|testAddChocolateWithNegativeNumber()|Test that if we add a negative number to be the amount of chocolate it will throw an exception|
+|TC_26|testSetCoffee()|Test to check if the amount of coffee is correct or not|
+|TC_27|testAddCoffee()|Test to check if the added amount of coffee is correct or not|
+|TC_28|testAddCoffeeWithNoneNumber()|Test that if we add a none number to be the amount of coffee it will throw an exception|
+|TC_29|testAddCoffeeWithNegativeNumber()|Test that if we add a negative number to be the amount of coffee it will throw an exception|
+|TC_30|testSetMilk()|Test to check if the amount of milk is correct or not|
+|TC_31|testAddMilk()|Test to check if the added amount of milk is correct or not|
+|TC_32|testAddMilkWithNoneNumber()|Test that if we add a none number to be the amount of milk it will throw an exception|
+|TC_33|testAddMilkWithNegativeNumber()|Test that if we add a negative number to be the amount of milk it will throw an exception|
+|TC_34|testSetSugar()|Test to check if the amount of sugar is correct or not|
+|TC_35|testAddSugar()|Test to check if the added amount of sugar is correct or not|
+|TC_36|testAddSugarWithNoneNumber()|Test that if we add a none number to be the amount of sugar it will throw an exception|
+|TC_37|testAddSugarWithNegativeNumber()|Test that if we add a negative number to be the amount of sugar it will throw an exception|
+|TC_38|testEnoughIngredients()|Test to check if there is enough ingredients to make a coffee, if not, it will throw an exception|
